@@ -1,0 +1,3 @@
+version=1.0.0
+page=https://github.com/Anthrax2U/wotw-extinction-version
+news=First release
