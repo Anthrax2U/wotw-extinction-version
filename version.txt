@@ -1,3 +1,3 @@
 version=1.0.0
-page=https://github.com/Anthrax2U/wotw-extinction-version
+page=https://www.gta5-mods.com/scripts/war-of-the-worlds-extinction
 news=First release
